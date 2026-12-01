@@ -198,7 +198,7 @@ function App() {
             <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-violet-600 text-white">
               <Sparkles size={20} />
             </div>
-            <span className="text-xl font-bold tracking-tight">landed<span className="text-violet-600">.</span></span>
+            <span className="text-xl font-bold tracking-tight">Tandem<span className="text-violet-600">.</span></span>
           </div>
           <button onClick={() => setMobileMenu(false)} className="lg:hidden">
             <X size={21} />
